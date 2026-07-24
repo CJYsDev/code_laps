@@ -1,0 +1,17 @@
+{
+  "event_id": "gas-88a29e8065aa-20260604100000-0001",
+  "device_id": "88a29e8065aa",
+  "zone_id": "ZONE-A",
+  "event_time": "2026-06-04 01:00:00+00:00",
+  "co2_now": 574.0,
+  "co2_avg_1m": 574.0,
+  "co2_avg_5m": 574.0,
+  "co2_slope": null,
+  "co2_std_5m": null,
+  "temp_now": 26.0,
+  "humidity_now": 42.0,
+  "hour": 1,
+  "dayofweek": 3,
+  "points_in_5m": 1,
+  "slope_interval_sec": null
+}
