@@ -17,6 +17,9 @@ env/
 # ...but keep the committed *.example samples
 !*.example
 
+# inspect_silver.py 등 점검 산출물
+lakehouse/_inspect/
+
 # Distribution / packaging
 *.egg-info/
 build/

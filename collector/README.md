@@ -122,3 +122,15 @@ Label 컬럼은 없다 — 정답은 운영자 피드백에서 와서 Training D
 1. MinIO 전환 — `LAKE_BASE` 변경 + `_append_line` / `write_partition` 구현
 2. cron 연결 → Airflow
 3. Training Dataset (운영자 피드백 UI 개발 후)
+
+
+
+---
+
+DuckDB로 파싱 후 데이터 확인
+
+```
+.venv/bin/python -m collector.tools.inspect_silver              # 수치 요약 + 그래프
+.venv/bin/python -m collector.tools.inspect_silver --no-chart   # 수치만
+.venv/bin/python -m collector.tools.inspect_silver --event-type gas.reading --out chart.png
+```
