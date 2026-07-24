@@ -29,7 +29,7 @@ from collector.core.envelope import EventEnvelope, make_event_id, make_trace_id
 from collector.core.storage import bronze, dlq
 from collector.core.time_utils import now_utc
 from collector.domains.gas.constants import EVENT_TYPE, SCHEMA_VERSION
-from collector.domains.gas.schema import GasIngestRequest
+from collector.domains.gas.ingest.schema import GasIngestRequest
 
 log = logging.getLogger(__name__)
 

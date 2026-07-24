@@ -26,15 +26,15 @@ from datetime import datetime
 from typing import Any
 
 from collector.core.time_utils import to_utc
-from collector.domains.gas import device_master
-from collector.domains.gas.rules import (
+from collector.domains.gas.reference import device_master
+from collector.domains.gas.silver.rules import (
     COLUMN_MAP,
     REQUIRED_KEYS,
     WATER_MAPPING_VERIFIED,
     Verdict,
     judge,
 )
-from collector.domains.gas.silver_schema import SilverGasRow
+from collector.domains.gas.silver.schema import SilverGasRow
 
 log = logging.getLogger(__name__)
 

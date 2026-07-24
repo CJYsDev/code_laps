@@ -24,13 +24,13 @@ import math
 from datetime import datetime, timedelta
 from typing import Any, Iterable
 
-from collector.domains.gas.feature_config import (
+from collector.domains.gas.feature.config import (
     MAX_SLOPE_INTERVAL_SEC,
     MIN_SLOPE_INTERVAL_SEC,
     WINDOW_1M_SEC,
     WINDOW_5M_SEC,
 )
-from collector.domains.gas.feature_schema import GasFeatureRow
+from collector.domains.gas.feature.schema import GasFeatureRow
 
 log = logging.getLogger(__name__)
 

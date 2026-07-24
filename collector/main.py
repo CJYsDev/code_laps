@@ -10,7 +10,7 @@ import logging
 from fastapi import FastAPI
 
 from collector.config import LAKE_BASE
-from collector.domains.gas.router import router as gas_router
+from collector.domains.gas.ingest.router import router as gas_router
 
 logging.basicConfig(
     level=logging.INFO,

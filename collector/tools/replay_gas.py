@@ -117,7 +117,7 @@ def build_records(start: datetime) -> list[dict]:
 
 def replay_direct(records: list[dict]) -> dict[str, int]:
     """HTTP 없이 핸들러를 직접 호출. 서버 없이 검증할 때 사용."""
-    from collector.domains.gas.router import handle_gas_event
+    from collector.domains.gas.ingest.router import handle_gas_event
 
     counts = {"accepted": 0, "dlq": 0, "unregistered": 0}
     for rec in records:

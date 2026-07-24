@@ -18,9 +18,9 @@ from datetime import datetime, timedelta, timezone
 import pandas as pd
 
 from collector.core.storage import feature as feature_store, silver as silver_store
-from collector.domains.gas import feature as gas_feature
+from collector.domains.gas.feature import build as gas_feature
 from collector.domains.gas.constants import EVENT_TYPE as GAS_EVENT_TYPE
-from collector.domains.gas.feature_config import LOOKBACK_SEC
+from collector.domains.gas.feature.config import LOOKBACK_SEC
 
 log = logging.getLogger(__name__)
 

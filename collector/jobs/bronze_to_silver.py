@@ -23,7 +23,7 @@ from pathlib import Path
 from collector.config import LAKE_BASE
 from collector.core.storage import quarantine, silver as silver_store
 from collector.core.time_utils import partition_keys
-from collector.domains.gas import silver as gas_silver
+from collector.domains.gas.silver import transform as gas_silver
 from collector.domains.gas.constants import EVENT_TYPE as GAS_EVENT_TYPE
 
 log = logging.getLogger(__name__)
